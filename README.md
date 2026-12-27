@@ -62,3 +62,4 @@ Turn on automatic downloads for your most played albums in the settings from day
 Amazon Music Desktop is an independent Windows client for Amazon's music service. Amazon and Amazon Music are trademarks of Amazon.com, Inc. or its affiliates. This page is not affiliated with or endorsed by Amazon.
 
 <!-- m:5a6d620227 -->
+
